@@ -1,0 +1,10 @@
+Aparna A
+BCA Honours (5th Semester)
+
+Skills:
+Python, Django, Flask, SQL, HTML, CSS, Git, GitHub
+
+Projects:
+- Pharmacy Prescription & Expiry Tracker (SDL): Built role-based access workflows and expiry tracking.
+- Smart Code Helper (SQL Edition): Zero-dependency Python CLI for SQL metrics, smell detection, and formatting.
+- Internship: Full-stack web development using Python and Django.

@@ -1,0 +1,8 @@
+Junior Python Backend Developer
+
+Requirements:
+- Strong Python and SQL skills
+- Experience with Django or REST APIs
+- Git and GitHub workflows
+- Unit testing and CI/CD familiarity
+- Clear technical documentation
